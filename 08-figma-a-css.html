@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ca">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>De Figma a CSS · DailyDose · Grup 12</title>
+  <meta name="description" content="Tipografia i paleta de colors de Figma i el seu equivalent en CSS." />
+  <link rel="icon" href="images/logo-dailydose.png" type="image/png" />
+  <link rel="stylesheet" href="styles/style.css" />
+</head>
+
+<body>
+  <main class="card">
+    <h1>De Figma a CSS</h1>
+    <div class="contenido">
+      <ul class="puntos">
+        <li><strong>Tipografia:</strong> Inter, sans-serif, amb títols en negreta.</li>
+        <li><strong>Verd</strong> com a color principal: botons, progrés i selecció.</li>
+        <li><strong>Fons clar</strong> i text blau fosc per a un contrast alt.</li>
+        <li><strong>Ambre</strong> per a l’estoc baix i <strong>vermell</strong> per als errors.</li>
+        <li>Els colors passen a variables CSS que es reutilitzen a tota la web.</li>
+      </ul>
+      <div class="columna-codigo">
+        <ul class="paleta" aria-label="Paleta de colors de DailyDose">
+          <li class="c-verde">#087F75</li>
+          <li class="c-claro">#E2F4F1</li>
+          <li class="c-fondo">#F4F8F7</li>
+          <li class="c-texto">#12263A</li>
+          <li class="c-gris">#465B6C</li>
+          <li class="c-error">#B42318</li>
+        </ul>
+        <pre><code>:root {
+  --verde: #087F75;
+  --verde-claro: #E2F4F1;
+  --fondo: #F4F8F7;
+  --texto: #12263A;
+  --error: #B42318;
+}
+body { font-family: &quot;Inter&quot;, sans-serif; }</code></pre>
+      </div>
+    </div>
+  </main>
+  <nav class="barra" aria-label="Navegació entre cards">
+    <a class="anterior" href="07-html.html">Anterior</a>
+    <span class="posicion">8 / 11</span>
+    <a class="siguiente" href="09-css-fragmento.html">Següent</a>
+  </nav>
+</body>
+
+</html>
