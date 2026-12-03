@@ -361,3 +361,37 @@ mark {
 .pantallas img {
   border: 1px solid var(--borde);
 }
+/* .idioma · todas las páginas: selector CAT / ES arriba a la derecha */
+.idioma {
+  position: fixed;
+  top: 0.8rem;
+  right: 1rem;
+  z-index: 10;
+  display: flex;
+  overflow: hidden;
+  font-size: 1rem;
+  font-weight: 700;
+  background: var(--blanco);
+  border: 2px solid var(--verde);
+  border-radius: 10px;
+}
+
+.idioma a {
+  padding: 0.25rem 0.7rem;
+  color: var(--verde);
+  text-decoration: none;
+}
+
+.idioma a[href]:hover {
+  background: var(--verde-claro);
+}
+
+.idioma a[aria-current="page"] {
+  color: var(--blanco);
+  background: var(--verde);
+}
+
+.idioma a:focus-visible {
+  outline: 3px solid #FFD98A;
+  outline-offset: -3px;
+}
