@@ -1,6 +1,6 @@
-/* DailyDose · Grup 12 · CSS compartit per totes les cards */
+/* DailyDose · Grupo 12 · CSS compartido por todas las cards */
 
-/* Variables de color (paleta de Figma) · totes les pàgines */
+/* Variables de color (paleta de Figma) · todas las páginas */
 :root {
   --verde: #087F75;
   --verde-oscuro: #065F58;
@@ -12,10 +12,10 @@
   --borde: #D5E2E1;
   --error: #B42318;
   --ambar: #7A4800;
-  /* reservat per a l'estoc baix, encara no s'usa */
+  /* reservado para el stock bajo, todavía no se usa */
 }
 
-/* Reinici · totes les pàgines */
+/* Reinicio · todas las páginas */
 * {
   box-sizing: border-box;
 }
@@ -25,7 +25,7 @@ body {
   height: 100%;
 }
 
-/* body · totes les pàgines: fila de la card + fila de la barra de navegació */
+/* body · todas las páginas: fila de la card + fila de la barra de navegación */
 body {
   margin: 0;
   display: grid;
@@ -40,7 +40,7 @@ body {
   background: var(--fondo);
 }
 
-/* index.html, 02 a 11 (totes) */
+/* index.html, 02 a 11 (todas) */
 .card {
   display: grid;
   grid-template-rows: auto minmax(0, 1fr);
@@ -49,7 +49,7 @@ body {
   padding: 1.1rem 3rem 0.9rem;
 }
 
-/* h1 (títol de la card) · index.html, 02 a 11 (totes) */
+/* h1 (título de la card) · index.html, 02 a 11 (todas) */
 h1 {
   margin: 0;
   justify-self: start;
@@ -59,7 +59,7 @@ h1 {
   border-bottom: 5px solid var(--verde);
 }
 
-/* .contenido · index.html, 02 a 11 (totes) */
+/* .contenido · index.html, 02 a 11 (todas) */
 .contenido {
   display: grid;
   grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
@@ -70,12 +70,12 @@ h1 {
   height: 100%;
 }
 
-/* .portada · només index.html (va junt amb .contenido) */
+/* .portada · solo index.html (va junto con .contenido) */
 .portada {
   grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.7fr);
 }
 
-/* .grupo · només index.html ("Grup 12") */
+/* .grupo · solo index.html ("Grupo 12") */
 .portada .grupo {
   margin: 0 0 0.4rem;
   font-size: 2.5rem;
@@ -83,14 +83,14 @@ h1 {
   color: var(--verde);
 }
 
-/* .titulo-proyecto · només index.html */
+/* .titulo-proyecto · solo index.html */
 .portada .titulo-proyecto {
   margin: 0 0 1.2rem;
   font-size: 1.5rem;
   color: var(--gris);
 }
 
-/* .puntos · index.html (integrants), 02 a 11 (llistes de punts) */
+/* .puntos · index.html (integrantes), 02 a 11 (listas de puntos) */
 .puntos {
   margin: 0;
   padding-left: 1.4rem;
@@ -108,13 +108,13 @@ h1 {
   color: var(--verde-oscuro);
 }
 
-/* A index.html la llista d'integrants va sense punts */
+/* En index.html la lista de integrantes va sin viñetas */
 .portada .puntos {
   list-style: none;
   padding: 0;
 }
 
-/* .logo · només index.html */
+/* .logo · solo index.html */
 .portada .logo {
   display: flex;
   justify-content: center;
@@ -128,7 +128,7 @@ h1 {
   max-height: 100%;
 }
 
-/* .barra · index.html, 02 a 11 (totes) */
+/* .barra · index.html, 02 a 11 (todas) */
 .barra {
   display: grid;
   grid-template-columns: 1fr auto 1fr;
@@ -159,17 +159,17 @@ h1 {
   outline-offset: 3px;
 }
 
-/* .posicion ("n / 11") · index.html, 02 a 11 (totes) */
+/* .posicion ("n / 11") · index.html, 02 a 11 (todas) */
 .barra .posicion {
   font-size: 1.125rem;
 }
 
-/* .siguiente · index.html, 02 a 10 (la 11 no en té) */
+/* .siguiente · index.html, 02 a 10 (la 11 no tiene) */
 .barra a.siguiente {
   justify-self: end;
 }
 
-/* 02-proyecto.html · classes noves en aquesta pàgina */ 
+/* 02-proyecto.html · clases nuevas en esta página */ 
 /* .visual · 02, 03, 04, 06, 07, 10, 11 */
 .visual {
   display: flex;
@@ -180,7 +180,7 @@ h1 {
   height: 100%;
 }
 
-/* figure, img i figcaption · 02, 03, 04, 05, 06, 07, 09, 10, 11 */
+/* figure, img y figcaption · 02, 03, 04, 05, 06, 07, 09, 10, 11 */
 figure {
   display: grid;
   grid-template-rows: minmax(0, 1fr) auto;
@@ -209,13 +209,13 @@ figcaption {
   flex: 1 1 0;
 }
 
-/* 03-benchmarking.html · classes noves en aquesta pàgina */
-/* .visual-ancha · 03, 04, 06 (visual més ample que el text) */
+/* 03-benchmarking.html · clases nuevas en esta página */
+/* .visual-ancha · 03, 04, 06 (visual más ancho que el texto) */
 .contenido.visual-ancha {
   grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
 }
 
-/* .bench · només 03: tres captures amb alçades iguals */
+/* .bench · solo 03: tres capturas con alturas iguales */
 .bench figure:nth-child(1) {
   flex-grow: 1.23;
 }
@@ -232,14 +232,14 @@ figcaption {
   border: 1px solid var(--borde);
 }
 
-/* 04-sketch.html · no té classes noves (usa .visual-ancha, .visual i .puntos) */
-/* 05-figma-componentes.html · classes noves en aquesta pàgina */
-/* .visual-izquierda · 05, 07 (visual a l'esquerra) */
+/* 04-sketch.html · no tiene clases nuevas (usa .visual-ancha, .visual y .puntos) */
+/* 05-figma-componentes.html · clases nuevas en esta página */
+/* .visual-izquierda · 05, 07 (visual a la izquierda) */
 .contenido.visual-izquierda {
   grid-template-columns: minmax(0, 0.7fr) minmax(0, 1.3fr);
 }
 
-/* .pantalla-y-variantes · només 05: pantalla de Figma + variants */
+/* .pantalla-y-variantes · solo 05: pantalla de Figma + variantes */
 .pantalla-y-variantes {
   display: grid;
   grid-template-columns: minmax(0, 0.42fr) minmax(0, 1fr);
@@ -248,7 +248,7 @@ figcaption {
   min-height: 0;
 }
 
-/* .variantes · només 05: quadrícula 2x2 de components */
+/* .variantes · solo 05: cuadrícula 2x2 de componentes */
 .variantes {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -261,8 +261,8 @@ figcaption {
   border: 0;
 }
 
-/* 06-figma-error.html · no té classes noves (usa .visual-ancha, .visual i .puntos) */
-/* 07-html.html · classes noves en aquesta pàgina */
+/* 06-figma-error.html · no tiene clases nuevas (usa .visual-ancha, .visual y .puntos) */
+/* 07-html.html · clases nuevas en esta página */
 /* .columna-codigo · 07, 08, 09 */
 .columna-codigo {
   display: grid;
@@ -272,7 +272,7 @@ figcaption {
   align-content: center;
 }
 
-/* pre i code (blocs de codi) · 07, 08, 09 */
+/* pre y code (bloques de código) · 07, 08, 09 */
 pre {
   margin: 0;
   padding: 0.8rem 1rem;
@@ -289,7 +289,7 @@ code {
   font-family: "Cascadia Mono", "Consolas", "Courier New", monospace;
 }
 
-/* mark (ressaltat dins del codi) · només 07 */
+/* mark (resaltado dentro del código) · solo 07 */
 mark {
   padding: 0 0.15em;
   color: var(--texto);
@@ -297,8 +297,8 @@ mark {
   border-radius: 4px;
 }
 
-/* 08-figma-a-css.html · classes noves en aquesta pàgina */
-/* .paleta · només 08: mostres de color */
+/* 08-figma-a-css.html · clases nuevas en esta página */
+/* .paleta · solo 08: muestras de color */
 .paleta {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -319,7 +319,7 @@ mark {
   border-radius: 10px;
 }
 
-/* .c-* · només 08: un color per mostra */
+/* .c-* · solo 08: un color por muestra */
 .paleta .c-verde {
   color: var(--blanco);
   background: var(--verde);
@@ -350,10 +350,10 @@ mark {
   background: var(--error);
 }
 
-/* 09-css-fragmento.html · no té classes noves (usa .columna-codigo, pre i .puntos) */
-/* 10-dificultades.html · no té classes noves (usa .visual i .puntos)*/
-/* 11-conclusiones.html · classes noves en aquesta pàgina */
-/* .pantallas · només 11: tres pantalles de Figma en fila (va junt amb .visual) */
+/* 09-css-fragmento.html · no tiene clases nuevas (usa .columna-codigo, pre y .puntos) */
+/* 10-dificultades.html · no tiene clases nuevas (usa .visual y .puntos)*/
+/* 11-conclusiones.html · clases nuevas en esta página */
+/* .pantallas · solo 11: tres pantallas de Figma en fila (va junto con .visual) */
 .pantallas {
   gap: 0.8rem;
 }
